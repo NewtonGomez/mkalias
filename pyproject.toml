@@ -21,7 +21,7 @@ requires-python = ">=3.8"
 dependencies = []
 
 [project.urls]
-Homepage = "https://github.com/yourusername/mkalias"
+Homepage = "https://github.com/NewtonGomez/mkalias"
 
 [project.scripts]
 mkalias = "mkalias.cli:main"

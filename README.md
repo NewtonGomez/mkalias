@@ -25,7 +25,7 @@ A lightweight command-line tool for creating and managing ZSH directory aliases.
 Clone the repository:
 
 ```bash
-git clone https://github.com/yourusername/mkalias.git
+git clone https://github.com/NewtonGomez/mkalias.git
 cd mkalias
 ```
 
