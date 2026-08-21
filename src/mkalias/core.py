@@ -20,7 +20,7 @@ class AliasManager:
         if metadata.get("subject"):
             comment += f",subject={metadata['subject']}"
             
-        return f"alias {name}='cd {path}'  {comment}\n"
+        return f"alias {name}='cd \"{path}\"'  {comment}\n" 
 
     def add_alias(self, name: str, target_path: str, metadata: Dict) -> None:
         """Appends or updates an alias in the .zshrc file."""

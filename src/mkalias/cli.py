@@ -50,7 +50,7 @@ def main():
         # ANSI Color Codes for terminal clarity
         HEADER = "\033[95m"
         BLUE = "\033[94m"
-        CYAN = "\033[96m"
+        CYAN = "\033[38;5;23m"
         GREEN = "\033[92m"
         RESET = "\033[0m"
         BOLD = "\033[1m"
